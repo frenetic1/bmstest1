@@ -52,6 +52,7 @@ add_executable(bms
     bms/app/monitoring/counters.c
     bms/sys/events/events.c
     bms/protocols/inverter/byd_can.c
+    bms/protocols/inverter/solax_can.c
     bms/drivers/isospi/isospi_master.c
     bms/drivers/isospi/isosnoop.c
     bms/app/state_machines/base.c

@@ -1,3 +1,5 @@
+#include "inverter.h"
+#ifdef BYD_CAN
 #include "config/allocations.h"
 #include "config/limits.h"
 #include "config/pins.h"
@@ -413,3 +415,4 @@ void inverter_tick(bms_model_t *model) {
     //     transmit_cycle = 0;
     // }
 }
+#endif

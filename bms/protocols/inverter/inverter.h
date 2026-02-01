@@ -10,3 +10,11 @@ void init_inverter();
 // handshakes and then send regular messages. Consider staggering messages to
 // avoid exceeding the CAN transmit buffer size.
 void inverter_tick(bms_model_t *model);
+
+// Inverter selection - only one should be defined
+#define SOLAX_CAN
+//#define BYD_CAN
+
+// Solax inverter configuration values
+#define SOLAX_NUMBER_OF_MODULES 0
+#define SOLAX_BATTERY_TYPE 0x50
